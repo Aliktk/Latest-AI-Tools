@@ -199,6 +199,7 @@ Whether you are a **beginner** exploring AI for the first time or a **seasoned p
 | Olli.ai | Ask questions of your data and get charts fast. | [Link](https://olli.ai) |
 | WolframAlpha | Computational answers across math, science, and more. | [Link](https://www.wolframalpha.com) |
 | IdeasAI | GPT-powered startup and project idea generator. | [Link](https://ideasai.com) |
+| HealthVietnam | Free browser-private clinical calculators (60), 52 evidence-based health quizzes, 134,700+ medical facilities directory, 5 agent skills, and zero-auth Remote MCP server (Zero-PHI, educational reference). | [Link](https://healthvietnam.com) |
 
 ## 🎉 Fun & Experimental
 
